@@ -1,5 +1,5 @@
-# category 1
+#### category 1
 
+- [[home]]
 
-
-# category 2
+#### category 2
